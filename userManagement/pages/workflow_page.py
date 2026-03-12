@@ -172,4 +172,4 @@ class WorkflowPage:
     # ─── Add Row button ───────────────────────────────────────────
     def click_add_row(self):
         self.page.get_by_role("button", name="Add Row").click()
-        self.page.wait_for_timeout(800)
+        self.page.wait_for_timeout(900)
